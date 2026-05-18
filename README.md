@@ -15,9 +15,3 @@ This project intentionally uses outdated dependencies to trigger Dependabot aler
 | lodash | 4.17.20 | Utility functions |
 | axios | 0.21.1 | HTTP client |
 | helmet | 4.6.0 | Security headers |
-
-## Enabling Dependabot
-
-1. Go to **Settings → Code security and analysis**
-2. Enable **Dependabot alerts**
-3. Enable **Dependabot security updates**
